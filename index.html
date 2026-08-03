@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Rêvo Production — Audiovisuel & Développement</title>
+  <meta name="description" content="Studio de production audiovisuelle et développement web, Android et PC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="navbar">
+    <nav class="nav-inner">
+      <a href="#accueil" class="logo">
+        <span class="logo-mark">
+          <img src="asset/Icone/LOGO REVO application transparent 512.png" alt="Logo Rêvo application" class="logo-image" />
+        </span>
+        <span class="logo-text">Rêvo<span class="dot">.</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="studio.html">Studio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="processus.html">Processus</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn-primary nav-cta">Démarrer un projet</a>
+      <button
+        id="menuBtn"
+        class="menu-btn"
+        aria-label="Menu"
+        aria-expanded="false"
+        onclick="const btn=this; const menu=document.getElementById('mobileMenu'); const isOpen=btn.classList.toggle('open'); menu.classList.toggle('open', isOpen); btn.setAttribute('aria-expanded', String(isOpen));"
+      ><span></span><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="studio.html">Studio</a>
+      <a href="services.html">Services</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="processus.html">Processus</a>
+      <a href="equipe.html">Équipe</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="contact.html" class="btn-primary">Démarrer un projet</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="accueil" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.pexels.com/photos/3411420/pexels-photo-3411420.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Tournage en studio" />
+      <div class="hero-overlay"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <div class="container hero-content">
+      <div class="badge reveal"><span class="spark"></span>Boîte de production créative · Depuis 2010</div>
+      <h1 class="reveal">Studio Rêvo Production<br><span class="text-gradient">De l'image au code</span></h1>
+      <p class="reveal hero-desc">Fondé par Ben Michael Gandjipou, le studio allie 16 années d'expérience en audiovisuel, cinéma et technologies. Production de clips, films, sites web, applications et jeux vidéo — un seul partenaire créatif.</p>
+      <div class="reveal hero-actions">
+        <a href="contact.html" class="btn-primary">Démarrer un projet <span class="arrow">→</span></a>
+        <a href="realisations.html" class="btn-ghost"><span class="play-dot">▶</span> Voir nos réalisations</a>
+      </div>
+      <div class="reveal hero-stats">
+        <div class="stat"><div class="stat-value">2010</div><div class="stat-label">Création</div></div>
+        <div class="stat"><div class="stat-value">16 ans</div><div class="stat-label">D'expérience</div></div>
+        <div class="stat"><div class="stat-value">500+</div><div class="stat-label">Clips réalisés</div></div>
+      </div>
+    </div>
+    <div class="scroll-cue"><div class="scroll-cue-dot"></div></div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <section class="marquee-section">
+    <div class="container">
+      <p class="marquee-label">Ils nous font confiance</p>
+      <div class="marquee">
+        <div class="marquee-fade left"></div>
+        <div class="marquee-fade right"></div>
+        <div class="marquee-track" id="marqueeTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / STUDIO ===== -->
+  <section id="studio" class="section about-section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-story">
+          <span class="eyebrow reveal">Le studio</span>
+          <h2 class="reveal">Studio Rêvo Production</h2>
+          <div class="reveal about-text">
+            <p>Fondé en <strong>2010</strong> par <strong>Ben Michael Gandjipou</strong>, le Studio Rêvo Production est une boîte de production créative et polyvalente, forte de <strong>16 années de carrière</strong> dans les domaines audiovisuels, cinématographiques et technologiques.</p>
+            <p class="muted">De l'image au son, du web au jeu vidéo, le studio accompagne artistes, marques et entrepreneurs centrafricains comme internationaux avec une même exigence de qualité.</p>
+          </div>
+          <div class="about-stats reveal" id="aboutStats"></div>
+        </div>
+        <div class="about-expertise" id="aboutExpertise"></div>
+      </div>
+
+      <div class="reveal about-achievements-header">
+        <span class="eyebrow">Réalisations marquantes</span>
+        <h3>Un impact qui se mesure</h3>
+      </div>
+      <div class="about-achievements" id="aboutAchievements"></div>
+
+      <!-- Founder quote -->
+      <div class="reveal founder-quote">
+        <div class="quote-mark">“</div>
+        <blockquote>Nous croyons qu'un bon produit naît de la rencontre entre l'émotion de l'image et la rigueur du code. C'est cette double culture que nous mettons au service de chaque projet.</blockquote>
+        <div class="quote-author">
+          <span class="quote-line"></span>
+          <span class="quote-name">Ben Michael Gandjipou</span>
+          <span class="quote-role">— Fondateur</span>
+          <span class="quote-line"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Nos expertises</span>
+        <h2>De l'image au code, un seul studio</h2>
+        <p>Deux métiers, une exigence : produire des expériences qui marquent. Audiovisuel d'un côté, développement numérique de l'autre.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section id="realisations" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Réalisations</span>
+        <h2>Des projets qui parlent</h2>
+        <p>Une sélection de nos derniers travaux en production audiovisuelle, game et développement numérique, dont “Jeux vidéo 3D & 2D — Android & PC”.</p>
+      </div>
+      <div class="filters reveal" id="filters"></div>
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Témoignages</span>
+        <h2>Ce que disent nos clients</h2>
+        <p>La confiance se construit projet après projet. Voici ce qu'ils en retiennent.</p>
+      </div>
+      <div class="testimonials-grid" id="testimonialsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section cta-section">
+    <div class="cta-glow"></div>
+    <div class="container reveal">
+      <h2>Un projet en tête&nbsp;?<br><span class="text-gradient">Donnons-lui vie.</span></h2>
+      <p>Que ce soit un clip, un film, un site web, une application ou un jeu vidéo — parlons-en. On vous répond sous 24h.</p>
+      <a href="contact.html" class="btn-primary cta-btn">Démarrer un projet <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 7 L12 18 L18 7" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="18" r="1.6" fill="#FCD34D"/></svg></span>
+            <span class="logo-text">Studio Rêvo<span class="dot">.</span></span>
+          </a>
+          <p class="footer-desc">Studio de production audiovisuelle et de développement web, mobile et desktop. De l'image au code, un seul partenaire.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="Twitter">✦</a>
+            <a href="#" aria-label="GitHub">⌥</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="services.html">Production audiovisuelle</a>
+          <a href="services.html">Sites web</a>
+          <a href="services.html">Applications Android</a>
+          <a href="services.html">Applications PC</a>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="equipe.html">Notre équipe</a>
+          <a href="processus.html">Processus</a>
+          <a href="realisations.html">Réalisations</a>
+          <a href="tarifs.html">Tarifs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="contact.html">Démarrer un projet</a>
+          <a href="contact.html">Devis sur mesure</a>
+          <a href="contact.html">Support</a>
+          <a href="contact.html">Recrutement</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Studio Rêvo Production. Tous droits réservés.</p>
+        <a href="index.html" class="back-top">Retour en haut <span>↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

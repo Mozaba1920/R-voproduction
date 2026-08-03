@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Studio Rêvo Production</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+
+  <section id="contact" class="section contact-section" style="padding-top:8rem;">
+    <div class="glow glow-3"></div>
+    <div class="glow glow-4"></div>
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <span class="eyebrow reveal">Contact</span>
+          <h2 class="reveal">Parlons de votre projet</h2>
+          <p class="reveal contact-lead">Une idée, un brief, une simple question ? Écrivez-nous : on revient vers vous sous 24h ouvrées.</p>
+          <div class="contact-rows reveal">
+            <a href="mailto:contact@revoproduction.studio" class="contact-row">
+              <span class="contact-icon">✉</span>
+              <div><div class="contact-label">Email</div><div class="contact-value">Gandjipouben@gmail.com</div></div>
+            </a>
+            <a href="tel:+33123456789" class="contact-row">
+              <span class="contact-icon">☎</span>
+              <div><div class="contact-label">Téléphone</div><div class="contact-value">+236 72 77 58 96</div></div>
+            </a>
+            <div class="contact-row">
+              <span class="contact-icon">⌖</span>
+              <div><div class="contact-label">Studio</div><div class="contact-value">Sica Saîdou vers le pont RDC</div></div>
+            </div>
+          </div>
+          <div class="availability reveal">
+            <span class="pulse-dot"></span>
+            Disponible pour de nouveaux projets ce trimestre.
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <div class="field">
+              <label>Nom complet <span class="req">*</span></label>
+              <input name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="field">
+              <label>Email <span class="req">*</span></label>
+              <input name="email" type="email" placeholder="vous@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>Téléphone (optionnel)</label>
+              <input name="phone" type="tel" placeholder="+236 72 77 58 96" />
+            </div>
+            <div class="field">
+              <label>Service</label>
+              <select name="service" id="serviceSelect"></select>
+            </div>
+          </div>
+          <div class="field full">
+            <label>Votre message <span class="req">*</span></label>
+            <textarea name="message" rows="5" placeholder="Décrivez votre projet, vos objectifs, vos délais…" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-btn" id="submitBtn">
+            <span class="btn-text">Envoyer le message</span>
+            <span class="btn-icon">➤</span>
+          </button>
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="page.js"></script>
+  <script>renderServiceSelect(); initContactForm(); observeReveals();</script>
+</body>
+</html>

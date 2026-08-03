@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Réalisations — Studio Rêvo Production</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+
+  <section id="realisations" class="section" style="padding-top:8rem;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Réalisations</span>
+        <h2>Des projets qui parlent</h2>
+        <p><strong>Notre expertise</strong> Une sélection de nos derniers travaux en production audiovisuelle, audio et développement numérique.</p>
+      </div>
+      <div class="filters reveal" id="filters"></div>
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+  <script src="page.js"></script>
+  <script>
+    renderFilters();
+    renderPortfolio();
+    observeReveals();
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    document.getElementById('lightbox').addEventListener('click', (e) => { if (e.target.id === 'lightbox') closeLightbox(); });
+  </script>
+</body>
+</html>
